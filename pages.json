@@ -1,0 +1,81 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path" : "pages/Home/Home",
+			"style" : 
+			{
+				"navigationBarTitleText" : "首页",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path" : "pages/Pets/Pets",
+			"style" : 
+			{
+				"navigationBarTitleText" : "宠物",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path" : "pages/Appointments/Appointments",
+			"style" : 
+			{
+				"navigationBarTitleText" : "预约",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path" : "pages/Treatments/Treatments",
+			"style" : 
+			{
+				"navigationBarTitleText" : "治疗",
+				"enablePullDownRefresh": false
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"easycom": {
+	  "autoscan": true, // 自动扫描组件
+	  "^uni-(.*)": "@dcloudio/uni-ui/lib/uni-$1/uni-$1.vue"
+	},
+	 "tabBar": {
+	      "color": "#999999", /* 未选中时的文字颜色 */
+	         "selectedColor": "#a97eff", /* 选中时的文字颜色 */
+	         "backgroundColor": "#ffffff", /* 背景色 */
+	         "borderStyle": "white", /* 导航栏边框颜色 */
+	         "height": "60px", /* 增加导航栏高度 */
+	     "list": [
+	       {
+	         "pagePath": "pages/Home/Home",
+	         "text": "首页",
+	         "iconPath": "static/home.png",
+	         "selectedIconPath": "static/home.png"
+	
+	       },
+	       {
+	         "pagePath": "pages/Pets/Pets",
+	         "text": "宠物",
+	         "iconPath": "static/pets.png",
+	         "selectedIconPath": "static/pets.png"
+	       },
+	       {
+	         "pagePath": "pages/Appointments/Appointments",
+	         "text": "预约",
+	         "iconPath": "static/ap.png",
+	         "selectedIconPath": "static/ap.png"
+			 },
+	       {
+	         "pagePath": "pages/Treatments/Treatments",
+	         "text": "治疗",
+	         "iconPath": "static/treatmenrts.png",
+	         "selectedIconPath": "static/treatmenrts.png"
+	       }
+	     ]
+	   }
+	   
+}
